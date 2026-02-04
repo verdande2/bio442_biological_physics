@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "pre-commit (on git stage)",
+			"task": "strip_notebook_metadata",
+            "type": "shell",
+            "command": ".\nbstripout argument1",
+			"problemMatcher": [
+				"$pcmatcher"
+			],
+			"group": "none",
+			"label": "pre-commit metdata cleanup",
+            "presentation": {
+                "reveal": "always"
+            }
+		}
+	]
+}
